@@ -1,0 +1,144 @@
+.logo{
+    color: brown;
+    margin: 0;
+}
+html{
+    scroll-behavior: smooth;
+}
+nav{
+ background-image: url(../images/background.webp);
+ position: sticky;
+ top:0;
+ z-index: 1000;
+}
+.top-nav{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row-reverse;
+    padding: 10px;
+    width: 95%;
+    margin: auto;
+}
+.navigations a{
+    text-decoration: none;
+    color: white;
+    padding: 0 10px;
+}
+header{
+    color: white;
+    text-align: center;
+}
+header h1, header p{
+    padding: 0;
+    margin: 0;
+}
+.discount{
+    background-image: url(../images/bedphoto.jpg);
+    background-size: 100%;
+    background-attachment: fixed;
+     height: 70vh;
+margin: 10px;
+}
+.stay{
+    background-color: blue;
+    color: white;
+    width: fit-content;
+    position: relative;
+    top: 60%;
+}
+.stay p{
+    padding: 5px;
+    margin: 0;
+}
+p span{
+    font-size: 64px;
+    font-weight: bold;
+}
+.discount img{
+width:100% ;
+height: 30%;
+}
+.d-flex{
+    display: flex;
+    align-items: center;
+}
+.room-price{
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+}
+.card{
+    width:30% ;
+}
+.card img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+.check{
+    width: 100%;
+}
+.more-rooms{
+    display: flex;
+justify-content: space-around;
+}
+.more-rooms img{
+    width: 18%;
+    object-fit: cover;
+}
+.information{
+    background-image: url(../images/background.webp);
+text-align: center;
+color: white;
+padding: 20px;
+}
+@media(max-width:768px){
+    .top-nav{
+        flex-direction: column;
+        text-align: center;
+    }
+    .discount{
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+    }
+    .room-price{
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .card{
+        width: 80%;
+    }
+    .card ul{
+    list-style-type: none;
+    }
+    .check h2{
+        text-align: center;
+    }
+    .more-rooms{
+        flex-direction: column;
+        align-items: center;
+    
+        
+    }
+    .more-rooms img{
+        width: 80%;
+    }
+    .discount{
+        background-repeat: no-repeat;
+        height: 30vh;
+    }
+    .stay{
+        width: 30%;
+        top: 30%;
+    }
+    p span{
+        font-size: 40px;
+    }
+    .stay p{
+        font-size: 12px;
+    }
+    
+}
+
